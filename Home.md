@@ -1,0 +1,22 @@
+# Healthprofile Storage Service
+The Healthprofile Storage Service stores information about people and their healthprofile measures. The healthprofile can store an arbitrary number of measures for each person. A measure can store any value that fits into a Double.
+
+# The objects
+
+## Person
+The *Person* object stores the following information about a single person:
+* id: an unique id assigned by the database
+* sex: *f* for female, *m* for male
+* firstname: the firstname of the person
+* lastname: the lastname of the person
+* birthdate: the birthdate of the person
+
+## Measure
+* id: an unique id assigned by the database
+* type: what is this measure about (for example height, weight)
+* unit: the unit of measurement (for example cm, kg). It can be empty, if no unit of measurement is desired.
+* value: the value of the meausure
+* created: the date when the measure has been created
+
+
+# The methods
