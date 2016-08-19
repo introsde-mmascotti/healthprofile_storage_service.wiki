@@ -20,3 +20,23 @@ The *Person* object stores the following information about a single person:
 
 
 # The methods
+``` Integer createPerson(Person p) ```   
+Stores a new person in the database. If the person has an id, the corresponding person is updated.  
+
+``` Person getPersonById(Integer id) ```   
+Retrieves the person with the specified id.  
+
+``` List<Measure> getHealthProfile(Integer person_id) ```   
+Retrieves the most recent measures of the person identified by *person_id*.  
+
+``` Measure getMeasure(Integer person_id, String measuretype)	 ```   
+Retrieves the most recent measure of the specified *measuretype* of the person identified by *person_id*.  
+
+``` addMeasureToHealthprofile(Person p, Measure m) ```   
+Adds a new measure *m* to the healthprofile of the person *p*. If an old measure exists, the old measure is archived.
+
+``` Measure updateMeasure(Measure m) ```   
+Updates the measure *m*. The existing measure is not replaced in the healthprofile and therefore not archived.  
+
+``` List<Measure> getMeasureHistory(Integer  person_id, String measuretype, Calendar from, Calendar to) ```   
+Retrieves all measures of the specified *measuretype* of the person identified by *person_id* in the period of time limited by the parameters *from* and *to*.
