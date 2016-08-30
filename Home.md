@@ -10,7 +10,17 @@ The *Person* object stores the following information about a single person:
 * firstname: the firstname of the person
 * lastname: the lastname of the person
 * birthdate: the birthdate of the person
-
+```
+<complexType name="person">
+    <sequence>
+        <element name="sex" type="unsignedShort"/>
+        <element name="firstname" type="string"/>
+        <element name="lastname" type="string"/>
+        <element name="birthdate" type="dateTime"/>
+    </sequence>
+    <attribute name="id" type="int"/>
+</complexType>
+```
 ## Measure
 * id: an unique id assigned by the database
 * type: what is this measure about (for example height, weight)
@@ -18,6 +28,17 @@ The *Person* object stores the following information about a single person:
 * value: the value of the meausure
 * created: the date when the measure has been created
 
+```
+<complexType name="measure">
+    <sequence>
+        <element name="id" type="int"/>
+        <element name="type" type="string"/>
+        <element name="unit" type="string"/>
+        <element name="value" type="double"/>
+        <element name="created" type="dateTime"/>
+    </sequence>
+</complexType>
+```  
 
 # The methods
 ``` Integer createPerson(Person p) ```   
