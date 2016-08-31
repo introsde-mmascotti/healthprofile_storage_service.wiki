@@ -1,7 +1,7 @@
 # Healthprofile Storage Service
 The Healthprofile Storage Service stores information about people and their healthprofile measures. The healthprofile can store an arbitrary number of measures for each person. A measure can store any value that fits into a Double.
 
-# The objects
+# Objects
 
 ## Person
 The *Person* object stores the following information about a single person:
@@ -40,7 +40,7 @@ The *Person* object stores the following information about a single person:
 </complexType>
 ```  
 
-# The methods
+# Methods
 ``` Integer createPerson(Person p) ```   
 Stores a new person in the database. If the person has an id, the corresponding person is updated.  
 
