@@ -28,7 +28,7 @@ The *Person* object stores the following information about a single person:
 * id: an unique id assigned by the database
 * type: what is this measure about (for example height, weight)
 * unit: the unit of measurement (for example cm, kg). It can be empty, if no unit of measurement is desired.
-* value: the value of the meausure
+* value: the value of the measure
 * created: the date when the measure has been created
 
 ```
