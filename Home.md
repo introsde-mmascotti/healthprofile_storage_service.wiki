@@ -1,6 +1,9 @@
 # Healthprofile Storage Service
 The Healthprofile Storage Service stores information about people and their healthprofile measures. The healthprofile can store an arbitrary number of measures for each person. A measure can store any value that fits into a Double.
 
+## WSDL location  
+``` https://isdemm-hpstorage-service.herokuapp.com?wsdl ```  
+
 # Objects
 
 ## Person
